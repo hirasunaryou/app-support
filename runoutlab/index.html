@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#062326">
+  <meta name="referrer" content="no-referrer">
+  <title>RunoutLab｜ビリヤード、残り3球の研究室</title>
+  <meta name="description" content="9ボールの残り3球を指で並べて、得意な一打から取り切る道を探そう。写真からの自由配置、20テーマの練習100題、10万球のシミュレーションを動画で紹介。">
+  <link rel="stylesheet" href="site.css">
+  <script src="player.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header>
+    <nav class="wrap bar" aria-label="メイン">
+      <a class="logo" href="index.html" aria-current="page"><span aria-hidden="true">9</span>Runout<b>Lab</b></a>
+      <a href="support.html">サポート</a>
+      <a href="support.html#faq">よくある質問</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="wrap hero">
+      <div>
+        <p class="kicker">ビリヤード　残り3球の研究室</p>
+        <h1>昨日のあの配置、<br><em>もう一度。</em></h1>
+        <p class="intro">7番は入った。でも、8番が薄すぎた。<br>手球をどこに残せばよかったのか。自分の配置で、押しと引きを比べてみよう。</p>
+        <div class="action">
+          <button class="play" type="button" aria-controls="film" data-play hidden>紹介を見る</button>
+          <a href="support.html">サポートへ <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="trailer">
+        <video id="film" src="web.mp4" width="1280" height="720" controls playsinline preload="none" poster="web.jpg" aria-label="RunoutLab 紹介動画" aria-describedby="description"></video>
+        <figcaption id="description"><span>アプリ紹介　約48秒</span><a href="web.mp4">動画を直接開く</a></figcaption>
+        <p role="status" class="notice" hidden></p>
+      </figure>
+    </section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="wrap feature">
+      <div>
+        <p class="kicker">自由配置と練習100題</p>
+        <h2>今日の課題は、<br>自分でつくれる。</h2>
+        <p>手球と7・8・9番を指で置く。台を撮った写真があれば、四隅と球の位置を合わせて、気になるところだけ手で直せます。</p>
+        <p>新しい配置を試す日は、20テーマから選べる「練習100題」へ。練習した配置には「ばっちり！」の印も残せます。</p>
+        <a class="jump" href="support.html#place">写真を使うときのヒント <span aria-hidden="true">→</span></a>
+      </div>
+      <img src="layout.jpg" alt="台の上で7番を指で動かす自由配置の例" width="1008" height="552" loading="lazy">
+    </section>
+    <section class="wrap feature reverse">
+      <div>
+        <p class="kicker">見本01のシミュレーション</p>
+        <h2>同じ一打を、<br><em>10万球</em>撞いたら？</h2>
+        <p>狙い、強さ、撞点に少しずつズレを加えると、手球の止まる位置は黄色い点のように広がります。回転とラシャの摩擦、球の衝突、クッションの反発を計算した結果です。</p>
+        <a class="jump" href="support.html#sample">この数字の読み方 <span aria-hidden="true">→</span></a>
+      </div>
+      <figure>
+        <img src="scatter.jpg" alt="7番入球後の手球の停止位置。帯状の広がりが半径14cmの目標円を横切る" width="876" height="468" loading="lazy">
+        <dl class="stats">
+          <div><dt>7番が入った</dt><dd>88,388<small> 球</small></dd></div>
+          <div><dt>うち手球が円内</dt><dd>78,348<small> 球</small></dd></div>
+        </dl>
+        <figcaption>中級者・バランス、中心撞き、初速2.10 m/sで7番を上サイドへ。仮想の一打を繰り返した例です。</figcaption>
+      </figure>
+    </section>
+    <section class="wrap closing">
+      <p class="kicker">取り方を比べる</p>
+      <h2>得意な一打で、9番まで。</h2>
+      <p>引き・殺し玉、押し、ひねり、中心撞き。得意な撞き方を選び、6画面で手球の行き先を見比べよう。</p>
+      <a class="button" href="support.html#guide">アプリ内の操作ガイドについて <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <footer><nav aria-label="フッター" class="wrap"><a href="support.html">サポート・よくある質問</a><a href="../contact/index.html">お問い合わせ</a><a href="../index.html">アプリ一覧</a></nav></footer>
+</body>
+</html>

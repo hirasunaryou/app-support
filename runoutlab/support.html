@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#062326">
+  <meta name="referrer" content="no-referrer">
+  <title>RunoutLab サポート｜よくある質問</title>
+  <meta name="description" content="RunoutLabのサポート。アプリ内の操作ガイド、自由配置や写真の使い方、シミュレーション結果の読み方、よくある質問とお問い合わせ先をご案内します。">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header>
+    <nav class="wrap bar" aria-label="メイン">
+      <a class="logo" href="index.html"><span aria-hidden="true">9</span>Runout<b>Lab</b></a>
+      <a href="index.html">アプリ紹介</a>
+      <a href="#faq">よくある質問</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="wrap narrow support-head">
+      <p class="kicker">残り3球の研究室</p>
+      <h1>RunoutLab サポート</h1>
+      <p>RunoutLabは、9ボールの7番から9番までをどう取り切るか、自分の得意な撞き方で試せるアプリです。試合の配置を再現したり、20テーマの100題から練習したい配置を選んだりできます。</p>
+      <nav aria-label="このページの目次" class="shortcuts">
+        <a href="#guide">操作ガイド</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+    </section>
+    <div class="divider" aria-hidden="true"></div>
+    <section class="wrap narrow" id="guide">
+      <h2>操作ガイドは、<em>アプリの右上</em>に。</h2>
+      <p>RunoutLabを開き、右上の「？」をタップしてください。お使いのバージョンに合わせたチュートリアル動画を、通信のない場所でも見直せます。</p>
+      <p class="muted">動画に対応しているのはバージョン0.4.0のBuild 5以降です。以前のビルドには、文章による案内があります。</p>
+    </section>
+    <section class="wrap narrow faq" id="faq">
+      <h2>よくある質問</h2>
+      <details><summary>練習100題以外の配置も試せますか？</summary><p>はい。手球と7・8・9番を自分で置けます。台の写真を取り込んで、球の位置を手で直すこともできます。</p></details>
+      <details id="place"><summary>写真をうまく取り込むコツは？</summary><p>台の四隅と4球が写り、球どうしが重なって見えない写真を選びます。写真から読み取った位置や球の番号は、実際の配置と見比べて調整してください。</p></details>
+      <details id="sample"><summary>紹介動画の10万球、どう読み取ればいいですか？</summary><p>見本01の最初の一打を10万回試し、7番が入ったのは88,388回。そのうち手球が半径14cmの目標円内に残ったのは78,348回です。入球後の88.6％、全体の78.3％です。9番までの取り切り率は、後の2球の結果も含めて考えます。</p></details>
+      <details><summary>表示された確率は、私の実際の成功率ですか？</summary><p>設定した実力に合わせて狙い・強さ・撞点を少しずつ変えたシミュレーションの結果です。摩擦や反発の係数には仮の値を使っています。同じ条件で取り方を比べる目安としてお使いください。</p></details>
+      <details><summary>同じ配置でも、結果が変わるのはなぜですか？</summary><p>初速や撞点のわずかな違いで、次の球を狙う角度が変わります。実力設定や試行回数によっても集計が変わるため、違いを調べるときは条件を一つずつ変えてみてください。</p></details>
+    </section>
+    <section class="wrap narrow contact" id="contact">
+      <h2>解決しないときは</h2>
+      <p>RunoutLabのバージョン、端末の機種、起きたことと直前の操作を文章でお知らせください。写真や個人情報は不要です。</p>
+      <a class="jump" href="../contact/index.html">お問い合わせ <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <footer><nav class="wrap" aria-label="フッター"><a href="index.html">アプリ紹介</a><a href="#guide">操作ガイドのご案内</a><a href="../index.html">アプリ一覧</a></nav></footer>
+  <script>
+    // Reveal an answer reached from the introduction or a direct link.
+    function showAnswer() {
+      const item = document.getElementById(location.hash.slice(1));
+      if (item && item.tagName === 'DETAILS') item.open = true;
+    }
+    showAnswer();
+    window.addEventListener('hashchange', showAnswer);
+  </script>
+</body>
+</html>
